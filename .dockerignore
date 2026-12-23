@@ -1,0 +1,53 @@
+# Dépendances et sorties de build (réinstallées / régénérées dans l'image)
+node_modules
+dist
+out-tsc
+tmp
+bazel-out
+.angular
+coverage
+.sass-cache
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker (inutile dans le contexte)
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# Déploiement / CI (pas utilisé par le build)
+k8s
+values.tpl.yaml
+.github
+.gitlab-ci.yml
+
+# Tests (non utilisés par `npm run build`)
+karma.conf.js
+tsconfig.spec.json
+src/**/*.spec.ts
+e2e
+
+# IDE / éditeurs
+.vscode
+.idea
+.editorconfig
+*.sublime-workspace
+.history
+
+# Documentation
+README.md
+*.md
+
+# Logs et fichiers système
+npm-debug.log*
+yarn-error.log*
+testem.log
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement locales
+.env
+.env.*
